@@ -1,4 +1,6 @@
 ```yaml
+vars:
+  dnsDomain: aws.foo.org
 ec2:
   SearchPath:
   - ec2
