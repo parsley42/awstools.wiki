@@ -1,4 +1,5 @@
 ```yaml
+# Common configuration variables
 vars:
   dnsDomain: aws.foo.org
 ec2:
